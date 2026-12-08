@@ -1,0 +1,170 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F5F5;
+    color: #333333;
+}
+
+.khung {
+    width: 860px;
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15)
+}
+
+h1 {
+    margin: 0;
+    padding: 14px;
+    background-color: #C8102E;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.tieu-de-phu {
+    margin: 0;
+    padding: 7px;
+    background-color: #FBE3E8;
+    color: #C8102E;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   5. BỐ CỤC NỘI DUNG
+============================== */
+
+.noi-dung {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 20px;
+    padding: 20px;
+    min-height: 470px;
+}
+
+
+/* ==============================
+   6. NỬA BÊN TRÁI
+   Cách thức nhận giải ở dưới cùng
+============================== */
+
+.cot-trai {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.cach-thuc {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   7. NỬA BÊN PHẢI
+============================== */
+
+.cot-phai {
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   8. HÌNH ẢNH SẢN PHẨM
+============================== */
+
+.anh-san-pham {
+    float: right;
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+    margin: 0 0 10px 12px;
+}
+
+
+/* ==============================
+   9. TIÊU ĐỀ CÁC MỤC
+============================== */
+
+.noi-dung h3 {
+    color: #A64D36;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   10. DANH SÁCH NỘI DUNG
+============================== */
+
+.noi-dung ul {
+    padding-left: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.noi-dung li {
+    margin-bottom: 7px;
+}
+
+
+/* ==============================
+   11. ĐƯỜNG KẺ DỌC
+============================== */
+
+.duong-ke {
+    background-color: #CCCCCC;
+    width: 1px;
+}
+
+
+/* ==============================
+   12. HIỂN THỊ TRÊN ĐIỆN THOẠI
+============================== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .khung {
+        width: 100%;
+    }
+
+    .noi-dung {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .cot-trai {
+        min-height: 250px;
+    }
+
+    .duong-ke {
+        width: 100%;
+        height: 1px;
+    }
+
+    .anh-san-pham {
+        width: 120px;
+        height: 170px;
+    }
+}
