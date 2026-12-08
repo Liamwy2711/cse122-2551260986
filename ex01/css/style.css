@@ -1,0 +1,76 @@
+/* Cài đặt chung cho toàn bộ trang */
+:root {
+    --mau-nen: #FFFDE7;
+    --mau-vien: #9E9E9E;
+    --mau-do: #D40000;
+    --mau-hong: #FFD9E6;
+    --mau-xanh: #0033CC;
+}
+
+/* Định dạng toàn bộ trang */
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    /* Căn giữa khung thơ bằng Flexbox */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* Khung chứa bài thơ */
+.khung-tho {
+    width: 640px;
+    padding: 24px;
+    box-sizing: border-box;
+
+    background-color: var(--mau-nen);
+    border: 1px solid var(--mau-vien);
+
+    text-align: center;
+}
+
+/* Tiêu đề bài thơ */
+h1 {
+    margin: 0 0 20px;
+    padding: 6px 0;
+
+    color: var(--mau-do);
+    background-color: var(--mau-hong);
+
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Định dạng chung cho các khổ thơ */
+.kho {
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* Khổ thơ màu xanh */
+.xanh {
+    color: var(--mau-xanh);
+}
+
+/* Khổ thơ màu đỏ */
+.do {
+    color: var(--mau-do);
+}
+
+/* Đường kẻ giữa các khổ thơ */
+hr {
+    width: 55%;
+    border: none;
+    border-top: 1px solid var(--mau-xanh);
+}
+
+/* Giúp khung thơ vừa màn hình điện thoại */
+@media (max-width: 700px) {
+    .khung-tho {
+        width: calc(100% - 32px);
+    }
+}
