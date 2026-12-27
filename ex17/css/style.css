@@ -1,1 +1,135 @@
-/* Giao diện biểu mẫu đăng ký được định nghĩa tại đây. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px 16px;
+  background: #fff7ed;
+  color: #1f2937;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-trang {
+  display: grid;
+  min-height: calc(100vh - 48px);
+  place-items: center;
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  padding: 28px 36px;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(124, 45, 18, 0.08);
+}
+
+.the-dk h1 {
+  margin: 0;
+  color: #9a3412;
+  font-size: 1.6rem;
+}
+
+.mo-ta {
+  margin: 7px 0 22px;
+  color: #6b7280;
+}
+
+.nhom-truong {
+  margin-top: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.nhom-truong input {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  color: #1f2937;
+  font: inherit;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.nhom-truong input:focus-visible {
+  outline: 3px solid rgba(194, 65, 12, 0.18);
+  outline-offset: 2px;
+}
+
+.nhom-truong input.loi {
+  border: 2px solid #dc2626;
+  background: #fef2f2;
+}
+
+.nhom-truong input.ok {
+  border: 2px solid #16a34a;
+  background: #fff;
+}
+
+.tb {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.tb:empty {
+  display: none;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+.nut-dang-ky {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 20px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #c2410c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.nut-dang-ky:hover {
+  background: #9a3412;
+}
+
+.nut-dang-ky:focus-visible {
+  outline: 3px solid rgba(194, 65, 12, 0.35);
+  outline-offset: 3px;
+}
+
+.phan-hoi-chung {
+  margin: 12px 0 0;
+  color: #16a34a;
+  text-align: center;
+}
+
+.phan-hoi-chung:empty {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .the-dk {
+    padding: 24px 20px;
+  }
+}
