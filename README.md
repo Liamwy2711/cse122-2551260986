@@ -38,10 +38,10 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/hoahong.gif
-└── ex21/
-    ├── index.html
-    ├── css/style.css
-    └── images/
+├── ex21/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
 └── ex22/
     ├── index.html
     ├── css/style.css
