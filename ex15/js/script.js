@@ -16,7 +16,7 @@ function capNhatManHinh() {
 function nhapKyTu(kyTu) {
   if (daTinh) {
     if (cacPhepToan.has(kyTu)) {
-      bieuThuc = manHinhKetQua.textContent;
+      bieuThuc = manHinhKetQua.textContent === "Lỗi" ? "" : manHinhKetQua.textContent;
     } else {
       bieuThuc = "";
     }
@@ -33,7 +33,7 @@ function nhapKyTu(kyTu) {
   } else if (kyTu === ".") {
     const soCuoi = bieuThuc.split(/[+−×÷%()]/).at(-1);
     if (!soCuoi.includes(".")) {
-      bieuThuc += soCuoi === "" ? "0." : ".";
+      bieuThuc += kyTuCuoi === ")" ? "×0." : soCuoi === "" ? "0." : ".";
     }
   } else if (cacPhepToan.has(kyTu)) {
     if (bieuThuc === "") {
@@ -59,6 +59,11 @@ function nhapKyTu(kyTu) {
 }
 
 function nhapDauNgoac() {
+  if (daTinh) {
+    bieuThuc = "";
+    daTinh = false;
+  }
+
   const soNgoacMo = (bieuThuc.match(/\(/g) || []).length;
   const soNgoacDong = (bieuThuc.match(/\)/g) || []).length;
   const kyTuCuoi = bieuThuc.at(-1);
@@ -84,6 +89,106 @@ function xoaManHinh() {
   capNhatManHinh();
 }
 
+function phanTichBieuThuc(chuoi) {
+  const chuanHoa = chuoi
+    .replaceAll("×", "*")
+    .replaceAll("÷", "/")
+    .replaceAll("−", "-")
+    .replace(/\s/g, "");
+  const cacToken = chuanHoa.match(/\d+(?:\.\d*)?|\.\d+|[()+\-*/%]/g) || [];
+
+  if (cacToken.length === 0 || cacToken.join("") !== chuanHoa) {
+    throw new Error("Biểu thức không hợp lệ");
+  }
+
+  let viTri = 0;
+
+  function docNgoacHoacSo() {
+    const token = cacToken[viTri];
+
+    if (token === "+" || token === "-") {
+      viTri += 1;
+      const giaTri = docNgoacHoacSo();
+      return token === "-" ? -giaTri : giaTri;
+    }
+
+    if (token === "(") {
+      viTri += 1;
+      const giaTri = docCongTru();
+      if (cacToken[viTri] !== ")") {
+        throw new Error("Thiếu dấu ngoặc đóng");
+      }
+      viTri += 1;
+      return giaTri;
+    }
+
+    if (token === undefined || token === ")" || !/^\d+(?:\.\d*)?$|^\.\d+$/.test(token)) {
+      throw new Error("Thiếu số trong biểu thức");
+    }
+
+    viTri += 1;
+    return Number(token);
+  }
+
+  function docNhanChia() {
+    let giaTri = docNgoacHoacSo();
+
+    while (["*", "/", "%"].includes(cacToken[viTri])) {
+      const toanTu = cacToken[viTri];
+      viTri += 1;
+      const soHang = docNgoacHoacSo();
+
+      if ((toanTu === "/" || toanTu === "%") && soHang === 0) {
+        throw new Error("Không thể chia cho 0");
+      }
+
+      if (toanTu === "*") {
+        giaTri *= soHang;
+      } else if (toanTu === "/") {
+        giaTri /= soHang;
+      } else {
+        giaTri %= soHang;
+      }
+    }
+
+    return giaTri;
+  }
+
+  function docCongTru() {
+    let giaTri = docNhanChia();
+
+    while (cacToken[viTri] === "+" || cacToken[viTri] === "-") {
+      const toanTu = cacToken[viTri];
+      viTri += 1;
+      const soHang = docNhanChia();
+      giaTri = toanTu === "+" ? giaTri + soHang : giaTri - soHang;
+    }
+
+    return giaTri;
+  }
+
+  const ketQua = docCongTru();
+  if (viTri !== cacToken.length || !Number.isFinite(ketQua)) {
+    throw new Error("Biểu thức không hợp lệ");
+  }
+
+  return ketQua;
+}
+
+function tinhKetQua() {
+  if (!bieuThuc) {
+    return;
+  }
+
+  try {
+    const giaTri = phanTichBieuThuc(bieuThuc);
+    manHinhKetQua.textContent = String(Number(giaTri.toPrecision(12)));
+  } catch {
+    manHinhKetQua.textContent = "Lỗi";
+  }
+  daTinh = true;
+}
+
 luoiPhim.addEventListener("click", (suKien) => {
   const phim = suKien.target.closest("button");
   if (!phim) {
@@ -92,6 +197,8 @@ luoiPhim.addEventListener("click", (suKien) => {
 
   if (phim.dataset.action === "clear") {
     xoaManHinh();
+  } else if (phim.dataset.action === "calculate") {
+    tinhKetQua();
   } else if (phim.dataset.action === "parenthesis") {
     if (daTinh) {
       bieuThuc = "";
@@ -120,6 +227,12 @@ document.addEventListener("keydown", (suKien) => {
     return;
   }
 
+  if (suKien.key === "Enter" || suKien.key === "=") {
+    suKien.preventDefault();
+    tinhKetQua();
+    return;
+  }
+
   const phimTuBanPhim = {
     "*": "×",
     "/": "÷",
@@ -129,7 +242,11 @@ document.addEventListener("keydown", (suKien) => {
   if (/^\d$/.test(kyTu) || [".", "+", "−", "×", "÷", "%"].includes(kyTu)) {
     nhapKyTu(kyTu);
   } else if (kyTu === "(" || kyTu === ")") {
-    bieuThuc += kyTu;
-    capNhatManHinh();
+    if (kyTu === "(") {
+      nhapDauNgoac();
+    } else {
+      bieuThuc += kyTu;
+      capNhatManHinh();
+    }
   }
 });
