@@ -1,30 +1,27 @@
-# Bài 14: 6 kỳ quan thiên nhiên Việt Nam
+# Bài tập HTML, CSS và JavaScript
 
 ## Giới thiệu
 
-Trang chuyên đề giới thiệu sáu kỳ quan thiên nhiên Việt Nam bằng các thẻ hình ảnh và mô tả ngắn. Danh sách thẻ được tạo từ mảng dữ liệu JavaScript.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi hỗ trợ tính biểu thức.
 
 ## Cấu trúc thư mục
 
 ```text
-ex14/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── images/
-    ├── 1-vinh-ha-long.jpg
-    ├── 2-son-doong.jpg
-    ├── 3-thac-ban-gioc.jpg
-    ├── 4-fansipan.jpg
-    ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+.
+├── ex14/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/             # Sáu ảnh kỳ quan
+└── ex15/
+    ├── index.html
+    ├── css/style.css
+    └── js/script.js
 ```
 
 ## Cách chạy
 
-Mở `ex14/index.html` bằng trình duyệt. Trang không cần cài thêm gói hoặc chạy máy chủ.
+Mở `ex14/index.html` để xem trang kỳ quan hoặc `ex15/index.html` để dùng máy tính. Hai bài không cần cài thêm gói hay chạy máy chủ.
 
 ## Công nghệ sử dụng
 
