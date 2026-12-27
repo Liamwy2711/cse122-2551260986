@@ -141,3 +141,32 @@ body {
   outline: 3px solid #a5b4fc;
   outline-offset: 3px;
 }
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .bang-gia {
+    padding: 18px;
+  }
+
+  .plans {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .plan.hot {
+    transform: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .bang-gia {
+    padding: 16px 12px;
+  }
+
+  .plan {
+    padding: 20px 16px 16px;
+  }
+}
