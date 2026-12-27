@@ -25,7 +25,7 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
-└── ex18/
+├── ex18/
     ├── index.html
     ├── css/style.css
     └── images/Diendien.jpg
