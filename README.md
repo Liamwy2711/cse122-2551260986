@@ -32,10 +32,3 @@ Mở `ex14/index.html` bằng trình duyệt. Trang không cần cài thêm gói
 - CSS3 Grid và media queries
 - JavaScript thuần
 
-## Tác giả
-
-Tên: [Họ tên của bạn] - MSV: [Mã sinh viên của bạn]
-
-## Ảnh chụp màn hình
-
-![Demo](./screenshot.png)
