@@ -1,0 +1,23 @@
+.club-card {
+  width: 100%;
+  max-width: 720px;
+}
+
+#frmCLB > .form-field {
+  min-width: 0;
+}
+
+#frmCLB fieldset .form-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#frmCLB fieldset .form-field label {
+  margin: 0;
+}
+
+#frmCLB input[type="radio"],
+#frmCLB input[type="checkbox"] {
+  flex: 0 0 auto;
+}
