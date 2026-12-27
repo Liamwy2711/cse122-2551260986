@@ -45,6 +45,15 @@ body {
   margin: 0 0 16px;
 }
 
+.noi-dung p:first-of-type::first-letter {
+  float: left;
+  margin: 0 5px 0 0;
+  color: #e65100;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.95;
+}
+
 .anh-bai-viet {
   margin: 0;
 }
@@ -81,6 +90,10 @@ body {
 .hop-phu li {
   margin-bottom: 6px;
   break-inside: avoid;
+}
+
+.hop-phu li:last-child {
+  margin-bottom: 0;
 }
 
 @media (max-width: 640px) {
