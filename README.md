@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar, Drawer và Grid.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6.
 
 ## Cấu trúc thư mục
 
@@ -53,15 +53,19 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 ├── ex24/
 │   ├── index.html
 │   └── css/style.css
-└── ex25/
+├── ex25/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex26/
     ├── index.html
     ├── css/style.css
-    └── images/
+    └── js/script.js
 ```
 
 ## Cách chạy
 
-Mở `ex14/index.html` đến `ex25/index.html` bằng trình duyệt để chạy từng bài. Bài 25 tải Bootstrap 6 từ jsDelivr và dùng các ảnh trong `ex25/images/`; các bài khác không cần cài thêm gói hay chạy máy chủ.
+Mở `ex14/index.html` đến `ex26/index.html` bằng trình duyệt để chạy từng bài. Bài 25 và Bài 26 tải Bootstrap 6 từ jsDelivr; Bài 25 dùng thêm ảnh trong `ex25/images/`.
 
 ## Công nghệ sử dụng
 
