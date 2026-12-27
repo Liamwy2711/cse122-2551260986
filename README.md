@@ -32,3 +32,10 @@ Mở `ex14/index.html` bằng trình duyệt. Trang không cần cài thêm gói
 - CSS3 Grid và media queries
 - JavaScript thuần
 
+## Tác giả
+
+Tên: Tạ Quỳnh Anh - MSV: 2551260986
+
+## Ảnh chụp màn hình
+
+![Demo](./screenshot.png)
