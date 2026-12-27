@@ -33,8 +33,12 @@ function kiemTraEmail() {
   }
 
   const dinhDangEmail = /^[^\s@]+@[^\s@]+(?:\.[^\s@]+)+$/;
-  if (!dinhDangEmail.test(email)) {
-    const mien = email.includes("@") ? email.slice(email.lastIndexOf("@") + 1) : "";
+  const mien = email.includes("@") ? email.slice(email.lastIndexOf("@") + 1) : "";
+  const cacNhanMien = mien.split(".");
+  const mienHopLe = cacNhanMien.every((nhan) =>
+    nhan.length > 0 && !nhan.startsWith("-") && !nhan.endsWith("-")
+  );
+  if (!dinhDangEmail.test(email) || email.includes("..") || !mienHopLe) {
     const lyDo = email.includes("@") && !mien.includes(".")
       ? "Email không hợp lệ (thiếu tên miền)"
       : "Email không đúng định dạng";

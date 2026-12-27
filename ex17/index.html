@@ -15,25 +15,25 @@
 
         <div class="nhom-truong">
           <label for="ho-ten">Họ và tên</label>
-          <input id="ho-ten" name="ho-ten" type="text" autocomplete="name" aria-describedby="tb-ho-ten">
+          <input id="ho-ten" name="ho-ten" type="text" minlength="2" required autocomplete="name" aria-describedby="tb-ho-ten">
           <p class="tb" id="tb-ho-ten" aria-live="polite"></p>
         </div>
 
         <div class="nhom-truong">
           <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="tb-email">
+          <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="tb-email">
           <p class="tb" id="tb-email" aria-live="polite"></p>
         </div>
 
         <div class="nhom-truong">
           <label for="mat-khau">Mật khẩu</label>
-          <input id="mat-khau" name="mat-khau" type="password" autocomplete="new-password" aria-describedby="tb-mat-khau">
+          <input id="mat-khau" name="mat-khau" type="password" minlength="6" required autocomplete="new-password" aria-describedby="tb-mat-khau">
           <p class="tb" id="tb-mat-khau" aria-live="polite"></p>
         </div>
 
         <div class="nhom-truong">
           <label for="xac-nhan-mat-khau">Xác nhận mật khẩu</label>
-          <input id="xac-nhan-mat-khau" name="xac-nhan-mat-khau" type="password" autocomplete="new-password" aria-describedby="tb-xac-nhan">
+          <input id="xac-nhan-mat-khau" name="xac-nhan-mat-khau" type="password" required autocomplete="new-password" aria-describedby="tb-xac-nhan">
           <p class="tb" id="tb-xac-nhan" aria-live="polite"></p>
         </div>
 
