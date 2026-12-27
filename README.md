@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas.
 
 ## Cấu trúc thư mục
 
@@ -33,16 +33,20 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/muine.jpg
-└── ex20/
+├── ex20/
     ├── index.html
     ├── css/style.css
     ├── js/script.js
     └── images/hoahong.gif
+└── ex21/
+    ├── index.html
+    ├── css/style.css
+    └── images/
 ```
 
 ## Cách chạy
 
-Mở `ex14/index.html` đến `ex20/index.html` bằng trình duyệt để chạy từng bài. Các bài không cần cài thêm gói hay chạy máy chủ. Bài 18 cần `ex18/images/Diendien.jpg`, Bài 19 cần `ex19/images/muine.jpg` và Bài 20 cần `ex20/images/hoahong.gif` để hiển thị đầy đủ.
+Mở `ex14/index.html` đến `ex21/index.html` bằng trình duyệt để chạy từng bài. Các bài không cần cài thêm gói hay chạy máy chủ. Bài 18 cần `ex18/images/Diendien.jpg`, Bài 19 cần `ex19/images/muine.jpg`, Bài 20 cần `ex20/images/hoahong.gif` và Bài 21 cần các ảnh trong `ex21/images/` để hiển thị đầy đủ.
 
 ## Công nghệ sử dụng
 
