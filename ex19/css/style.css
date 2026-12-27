@@ -69,3 +69,13 @@ body {
     max-width: 420px;
   }
 }
+
+@media (max-width: 420px) {
+  .noi-dung {
+    padding: 16px;
+  }
+
+  .cot-noi-dung h1 {
+    font-size: 25px;
+  }
+}
