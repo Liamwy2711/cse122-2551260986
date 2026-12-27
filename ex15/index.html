@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Máy tính bỏ túi đơn giản hỗ trợ các phép tính cơ bản và dấu ngoặc.">
+    <title>Máy tính bỏ túi</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main>
+      <h1 class="sr-only">Máy tính bỏ túi đơn giản</h1>
+      <section class="may-tinh" aria-label="Máy tính bỏ túi">
+        <div class="man-hinh" aria-live="polite" aria-atomic="true">
+          <p class="phep-tinh" id="phep-tinh">0</p>
+          <output class="ket-qua" id="ket-qua">0</output>
+        </div>
+
+        <div class="luoi-phim" role="group" aria-label="Bàn phím máy tính">
+          <button class="phim xoa" type="button" data-action="clear" aria-label="Xóa tất cả">C</button>
+          <button class="phim op" type="button" data-action="parenthesis" aria-label="Thêm dấu ngoặc">()</button>
+          <button class="phim op" type="button" data-value="%" aria-label="Phần dư">%</button>
+          <button class="phim op" type="button" data-value="÷" aria-label="Chia">÷</button>
+
+          <button class="phim so" type="button" data-value="7">7</button>
+          <button class="phim so" type="button" data-value="8">8</button>
+          <button class="phim so" type="button" data-value="9">9</button>
+          <button class="phim op" type="button" data-value="×" aria-label="Nhân">×</button>
+
+          <button class="phim so" type="button" data-value="4">4</button>
+          <button class="phim so" type="button" data-value="5">5</button>
+          <button class="phim so" type="button" data-value="6">6</button>
+          <button class="phim op" type="button" data-value="−" aria-label="Trừ">−</button>
+
+          <button class="phim so" type="button" data-value="1">1</button>
+          <button class="phim so" type="button" data-value="2">2</button>
+          <button class="phim so" type="button" data-value="3">3</button>
+          <button class="phim op" type="button" data-value="+" aria-label="Cộng">+</button>
+
+          <button class="phim so rong" type="button" data-value="0">0</button>
+          <button class="phim so" type="button" data-value=".">.</button>
+          <button class="phim bang" type="button" data-action="calculate" aria-label="Tính kết quả">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
