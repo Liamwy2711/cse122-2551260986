@@ -5,11 +5,92 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  color: #202820;
+  color: #252b25;
   background: #fff;
 }
 
 .trang-chuyen-de {
-  max-width: 1100px;
+  width: min(100%, 900px);
   margin: 0 auto;
+  padding: 28px 0 36px;
+}
+
+.dai-tieu-de {
+  padding: 18px;
+  color: #ffeb3b;
+  background: #2e7d32;
+  text-align: center;
+}
+
+.dai-tieu-de h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+}
+
+.gioi-thieu {
+  padding: 14px 24px;
+  color: #1b5e20;
+  border-bottom: 1px solid #e0e6df;
+  font-style: italic;
+  text-align: center;
+}
+
+.gioi-thieu p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.the {
+  overflow: hidden;
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  border-bottom: 3px solid #2e7d32;
+  object-fit: cover;
+}
+
+.the h2 {
+  margin: 0;
+  padding: 12px 12px 4px;
+  color: #2e7d32;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.the p {
+  margin: 0;
+  padding: 0 12px 14px;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 680px) {
+  .trang-chuyen-de {
+    padding-top: 16px;
+  }
+
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+  }
 }
