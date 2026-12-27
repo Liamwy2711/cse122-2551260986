@@ -10,6 +10,11 @@ let cacCongViec = [
 ];
 let idTiepTheo = 4;
 
+function capNhatBoDem() {
+  const soViecChuaXong = cacCongViec.filter((congViec) => !congViec.daHoanThanh).length;
+  demCongViec.textContent = `Còn ${soViecChuaXong} việc chưa hoàn thành`;
+}
+
 function capNhatGiaoDien() {
   danhSachViec.replaceChildren();
 
@@ -44,8 +49,57 @@ function capNhatGiaoDien() {
     danhSachViec.append(mucViec);
   });
 
-  const soViecChuaXong = cacCongViec.filter((congViec) => !congViec.daHoanThanh).length;
-  demCongViec.textContent = `Còn ${soViecChuaXong} việc chưa hoàn thành`;
+  capNhatBoDem();
 }
+
+formCongViec.addEventListener("submit", (suKien) => {
+  suKien.preventDefault();
+
+  const tenViecMoi = oNhapViec.value.trim();
+  if (!tenViecMoi) {
+    oNhapViec.focus();
+    return;
+  }
+
+  cacCongViec.push({
+    id: idTiepTheo,
+    ten: tenViecMoi,
+    daHoanThanh: false,
+  });
+  idTiepTheo += 1;
+  oNhapViec.value = "";
+  capNhatGiaoDien();
+  oNhapViec.focus();
+});
+
+danhSachViec.addEventListener("change", (suKien) => {
+  const oKiem = suKien.target;
+  if (!oKiem.matches(".o-kiem")) {
+    return;
+  }
+
+  const mucViec = oKiem.closest(".muc-viec");
+  const idCongViec = Number(mucViec.dataset.id);
+  const congViec = cacCongViec.find((muc) => muc.id === idCongViec);
+  if (!congViec) {
+    return;
+  }
+
+  congViec.daHoanThanh = oKiem.checked;
+  mucViec.classList.toggle("done", congViec.daHoanThanh);
+  capNhatBoDem();
+});
+
+danhSachViec.addEventListener("click", (suKien) => {
+  const nutXoa = suKien.target.closest(".nut-xoa");
+  if (!nutXoa) {
+    return;
+  }
+
+  const mucViec = nutXoa.closest(".muc-viec");
+  const idCongViec = Number(mucViec.dataset.id);
+  cacCongViec = cacCongViec.filter((congViec) => congViec.id !== idCongViec);
+  capNhatGiaoDien();
+});
 
 capNhatGiaoDien();
