@@ -36,13 +36,16 @@ const luoiKyQuan = document.querySelector("#danh-sach-ky-quan");
 kyQuan.forEach((diaDanh, viTri) => {
   const the = document.createElement("article");
   the.className = "the";
+  the.setAttribute("aria-labelledby", `ky-quan-${viTri + 1}`);
 
   const anh = document.createElement("img");
   anh.src = diaDanh.anh;
   anh.alt = diaDanh.ten;
   anh.loading = "lazy";
+  anh.decoding = "async";
 
   const tieuDe = document.createElement("h2");
+  tieuDe.id = `ky-quan-${viTri + 1}`;
   tieuDe.textContent = `${viTri + 1}. ${diaDanh.ten}`;
 
   const moTa = document.createElement("p");
