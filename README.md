@@ -43,13 +43,13 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── css/style.css
 │   └── images/
 ├── ex22/
-    ├── index.html
-    ├── css/style.css
-    └── js/script.js
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
 ├── ex23/
-    ├── index.html
-    ├── css/style.css
-    └── images/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
 └── ex24/
     ├── index.html
     └── css/style.css
