@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký.
 
 ## Cấu trúc thư mục
 
@@ -17,7 +17,11 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── index.html
 │   ├── css/style.css
 │   └── js/script.js
-└── ex16/
+├── ex16/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+└── ex17/
     ├── index.html
     ├── css/style.css
     └── js/script.js
@@ -25,7 +29,7 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 
 ## Cách chạy
 
-Mở `ex14/index.html`, `ex15/index.html` hoặc `ex16/index.html` bằng trình duyệt để chạy từng bài. Các bài không cần cài thêm gói hay chạy máy chủ.
+Mở `ex14/index.html`, `ex15/index.html`, `ex16/index.html` hoặc `ex17/index.html` bằng trình duyệt để chạy từng bài. Các bài không cần cài thêm gói hay chạy máy chủ.
 
 ## Công nghệ sử dụng
 
