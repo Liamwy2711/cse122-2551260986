@@ -52,15 +52,30 @@ body {
   right: 0.75rem;
 }
 
-.carousel-overlay-controls .carousel-indicators {
-  position: absolute;
+.carousel-indicators-below {
+  position: static;
   right: auto;
-  bottom: 0.5rem;
-  left: 50%;
-  transform: translateX(-50%);
+  bottom: auto;
+  left: auto;
+  transform: none;
   margin: 0;
-  pointer-events: auto;
-  z-index: 2;
+  gap: 0.35rem;
+}
+
+.carousel-indicators-below button {
+  width: 0.6rem;
+  height: 0.6rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: #6c757d;
+  opacity: 0.45;
+}
+
+.carousel-indicators-below button.active {
+  background-color: var(--journey-accent);
+  opacity: 1;
 }
 
 .tab-content {
