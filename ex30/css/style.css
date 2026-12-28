@@ -18,7 +18,8 @@ body {
   background-color: var(--dashboard-sidebar-bg);
 }
 
-.sidebar h2 {
+.sidebar h5 {
+  font-size: 1rem;
   white-space: nowrap;
 }
 
