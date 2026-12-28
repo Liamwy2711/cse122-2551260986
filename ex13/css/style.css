@@ -22,7 +22,7 @@ body {
 .dong-ho-page { width: min(100%, 820px); }
 
 .dong-ho {
-  padding: 22px 18px;
+  padding: 10px 14px;
   border-radius: 8px;
   background: var(--clock-bg);
   text-align: center;
@@ -46,12 +46,12 @@ body {
 
 .loi-chao {
   margin: 24px 0 0;
-  padding: 16px 24px;
+  padding: 10px 24px;
   border-radius: 10px;
   background: var(--clock-greeting-bg);
   box-shadow: 0 8px 24px var(--clock-shadow);
   color: var(--clock-greeting-text);
-  font-size: clamp(1.6rem, 5vw, 2.3rem);
+  font-size: 22px;
   font-style: italic;
   text-align: center;
 }
