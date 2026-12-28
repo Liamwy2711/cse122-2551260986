@@ -8,7 +8,12 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 13 là đ
 
 ```text
 .
-├── ex13/`n│   ├── index.html`n│   ├── css/style.css`n│   ├── js/script.js`n│   └── images/00.gif–09.gif, haicham.gif`n├── ex14/
+├── ex13/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── js/script.js
+│   └── images/00.gif–09.gif, haicham.gif
+├── ex14/
 │   ├── index.html
 │   ├── css/style.css
 │   ├── js/script.js
@@ -104,6 +109,10 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 
 ## Ảnh chụp màn hình
 
+### Bài 13 — Đồng hồ LED thời gian thực
+
+![Giao diện Bài 13](./docs/demos/ex13.png)
+
 ### Bài 15 — Máy tính bỏ túi
 
 ![Giao diện Bài 15](./docs/demos/ex15.png)
@@ -165,5 +174,6 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 ### Bài 30 — Admin Dashboard
 
 ![Giao diện Bài 30](./docs/demos/ex30.png)
+
 
 
