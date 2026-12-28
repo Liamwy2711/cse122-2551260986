@@ -2,13 +2,13 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6; bài 27 giới thiệu danh lam thắng cảnh bằng Card, Dialog và Accordion; bài 28 trình chiếu ảnh điểm đến cùng các tab thông tin chuyến đi; bài 29 trình bày bảng kết quả học tập và phân trang; bài 30 là bảng điều khiển quản trị học phần Web.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 13 là đồng hồ LED thời gian thực và lời chào theo giờ; Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6; bài 27 giới thiệu danh lam thắng cảnh bằng Card, Dialog và Accordion; bài 28 trình chiếu ảnh điểm đến cùng các tab thông tin chuyến đi; bài 29 trình bày bảng kết quả học tập và phân trang; bài 30 là bảng điều khiển quản trị học phần Web.
 
 ## Cấu trúc thư mục
 
 ```text
 .
-├── ex14/
+├── ex13/`n│   ├── index.html`n│   ├── css/style.css`n│   ├── js/script.js`n│   └── images/00.gif–09.gif, haicham.gif`n├── ex14/
 │   ├── index.html
 │   ├── css/style.css
 │   ├── js/script.js
@@ -90,7 +90,7 @@ Không cần cài thêm package. Các bài Bootstrap lấy thư viện từ jsDe
 
 ## Cách chạy
 
-Mở file `index.html` của bài muốn xem (từ `ex14` đến `ex30`) trong trình duyệt. Bài 25, 26, 27, 28, 29 và 30 tải Bootstrap 6 từ jsDelivr. Bài 25, 27 và 28 dùng ảnh cục bộ trong thư mục `images/` tương ứng.
+Mở file `index.html` của bài muốn xem (từ `ex13` đến `ex30`) trong trình duyệt. Bài 25, 26, 27, 28, 29 và 30 tải Bootstrap 6 từ jsDelivr. Bài 25, 27 và 28 dùng ảnh cục bộ trong thư mục `images/` tương ứng.
 
 ## Công nghệ sử dụng
 
@@ -165,3 +165,4 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 ### Bài 30 — Admin Dashboard
 
 ![Giao diện Bài 30](./docs/demos/ex30.png)
+
