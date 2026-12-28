@@ -35,9 +35,21 @@ body {
   pointer-events: none;
 }
 
-.carousel-overlay-controls .carousel-control-prev,
-.carousel-overlay-controls .carousel-control-next {
+.carousel-overlay-controls .carousel-prev,
+.carousel-overlay-controls .carousel-next {
+  position: absolute;
+  top: 50%;
   pointer-events: auto;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.carousel-overlay-controls .carousel-prev {
+  left: 0.75rem;
+}
+
+.carousel-overlay-controls .carousel-next {
+  right: 0.75rem;
 }
 
 .carousel-overlay-controls .carousel-indicators {
@@ -48,10 +60,12 @@ body {
   transform: translateX(-50%);
   margin: 0;
   pointer-events: auto;
+  z-index: 2;
 }
 
 .tab-content {
   background-color: var(--journey-surface);
+  color: #212529;
 }
 
 @media (max-width: 575.98px) {
