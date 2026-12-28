@@ -128,6 +128,32 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 
 ![Giao diện Bài 20](./docs/demos/ex20.png)
 
+### Bài 21 — Cổng thông tin CSS Grid
+
+![Giao diện Bài 21](./docs/demos/ex21.png)
+
+### Bài 22 — Chế độ sáng và tối
+
+![Giao diện Bài 22 ở chế độ tối](./docs/demos/ex22-dark.png)
+
+![Giao diện Bài 22 ở chế độ sáng](./docs/demos/ex22-light.png)
+
+### Bài 23 — Thư viện ảnh Hover Zoom
+
+![Giao diện Bài 23](./docs/demos/ex23.png)
+
+### Bài 24 — Bảng giá khóa học
+
+![Giao diện Bài 24](./docs/demos/ex24.png)
+
+### Bài 25 — Trang du lịch với Navbar và Grid
+
+![Giao diện Bài 25](./docs/demos/ex25.png)
+
+### Bài 26 — Form đăng ký CLB
+
+![Giao diện Bài 26](./docs/demos/ex26.png)
+
 ### Bài 28 — Carousel và Tabs
 
 ![Giao diện Bài 28](./docs/demos/ex28.png)
