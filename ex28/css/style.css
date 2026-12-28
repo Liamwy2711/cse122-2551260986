@@ -1,0 +1,76 @@
+:root {
+  --journey-accent: #0d6efd;
+  --journey-surface: #fff;
+  --journey-caption: rgb(0 0 0 / 50%);
+  --carousel-height: 360px;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.journey {
+  max-width: 900px;
+}
+
+.journey h1 {
+  color: var(--journey-accent);
+}
+
+.carousel-item img {
+  width: 100%;
+  height: var(--carousel-height);
+  aspect-ratio: 404 / 215;
+  object-fit: cover;
+}
+
+.destination-caption {
+  max-width: calc(100% - 5rem);
+  background-color: var(--journey-caption);
+}
+
+.carousel-overlay-controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.carousel-overlay-controls .carousel-control-prev,
+.carousel-overlay-controls .carousel-control-next {
+  pointer-events: auto;
+}
+
+.carousel-overlay-controls .carousel-indicators {
+  position: absolute;
+  right: auto;
+  bottom: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  pointer-events: auto;
+}
+
+.tab-content {
+  background-color: var(--journey-surface);
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --carousel-height: 240px;
+  }
+
+  .destination-caption {
+    max-width: calc(100% - 4rem);
+    margin-bottom: 2.25rem !important;
+    padding: 0.5rem 0.75rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
