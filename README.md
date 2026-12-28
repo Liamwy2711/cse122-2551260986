@@ -104,6 +104,30 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 
 ## Ảnh chụp màn hình
 
+### Bài 15 — Máy tính bỏ túi
+
+![Giao diện Bài 15](./docs/demos/ex15.png)
+
+### Bài 16 — Danh sách việc cần làm
+
+![Giao diện Bài 16](./docs/demos/ex16.png)
+
+### Bài 17 — Đăng ký tài khoản
+
+![Giao diện Bài 17](./docs/demos/ex17.png)
+
+### Bài 18 — Bông điên điển
+
+![Giao diện Bài 18](./docs/demos/ex18.png)
+
+### Bài 19 — Mũi Né
+
+![Giao diện Bài 19](./docs/demos/ex19.png)
+
+### Bài 20 — Hiệu ứng ảnh CSS3
+
+![Giao diện Bài 20](./docs/demos/ex20.png)
+
 ### Bài 28 — Carousel và Tabs
 
 ![Giao diện Bài 28](./docs/demos/ex28.png)
