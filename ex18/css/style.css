@@ -61,7 +61,9 @@ body {
 .anh-bai-viet img {
   display: block;
   width: 100%;
+  max-height: 340px;
   height: auto;
+  object-fit: contain;
   border-radius: 8px;
 }
 

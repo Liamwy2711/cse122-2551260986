@@ -138,6 +138,7 @@ body {
 .quang-cao img {
   display: block;
   width: 100%;
+  height: auto;
   min-height: 44px;
   object-fit: contain;
   text-align: left;
