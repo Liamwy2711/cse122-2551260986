@@ -163,6 +163,10 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 
 ![Giao diện Bài 26](./docs/demos/ex26.png)
 
+### Bài 27 — Danh lam thắng cảnh
+
+![Giao diện Bài 27](./docs/demos/ex27.png)
+
 ### Bài 28 — Carousel và Tabs
 
 ![Giao diện Bài 28](./docs/demos/ex28.png)
@@ -174,6 +178,7 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 ### Bài 30 — Admin Dashboard
 
 ![Giao diện Bài 30](./docs/demos/ex30.png)
+
 
 
 
