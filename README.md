@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6; bài 27 giới thiệu danh lam thắng cảnh bằng Card, Dialog và Accordion.
 
 ## Cấu trúc thư mục
 
@@ -57,15 +57,30 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-└── ex26/
+├── ex26/
+│   ├── index.html
+│   ├── css/style.css
+│   └── js/script.js
+└── ex27/
     ├── index.html
     ├── css/style.css
-    └── js/script.js
+    └── images/
 ```
+
+## Installation
+
+Clone repository và chuyển vào thư mục dự án:
+
+```bash
+git clone https://github.com/Liamwy2711/cse122-2551260986.git
+cd cse122-2551260986
+```
+
+Không cần cài thêm package. Các bài Bootstrap lấy thư viện từ jsDelivr nên cần kết nối Internet khi mở trang.
 
 ## Cách chạy
 
-Mở `ex14/index.html` đến `ex26/index.html` bằng trình duyệt để chạy từng bài. Bài 25 và Bài 26 tải Bootstrap 6 từ jsDelivr; Bài 25 dùng thêm ảnh trong `ex25/images/`.
+Mở file `index.html` của bài muốn xem (từ `ex14` đến `ex27`) trong trình duyệt. Bài 25, 26 và 27 tải Bootstrap 6 từ jsDelivr. Bài 25 và 27 dùng ảnh cục bộ trong thư mục `images/` tương ứng.
 
 ## Công nghệ sử dụng
 
