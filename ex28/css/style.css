@@ -53,13 +53,14 @@ body {
 }
 
 .carousel-indicators-below {
-  position: static;
+  position: absolute;
   right: auto;
-  bottom: auto;
-  left: auto;
-  transform: none;
+  bottom: 0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
   margin: 0;
   gap: 0.35rem;
+  z-index: 2;
 }
 
 .carousel-indicators-below button {
