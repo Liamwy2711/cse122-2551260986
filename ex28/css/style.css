@@ -70,12 +70,15 @@ body {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background-color: #6c757d;
-  opacity: 0.45;
+  background-color: #fff;
+  opacity: 0.35;
+  transition: width 0.2s ease, opacity 0.2s ease;
 }
 
 .carousel-indicators-below button.active {
-  background-color: var(--journey-accent);
+  width: 1.2rem;
+  border-radius: 999px;
+  background-color: #fff;
   opacity: 1;
 }
 
