@@ -104,4 +104,14 @@ Tên: Tạ Quỳnh Anh - MSV: 2551260986
 
 ## Ảnh chụp màn hình
 
-![Demo](./screenshot.png)
+### Bài 28 — Carousel và Tabs
+
+![Giao diện Bài 28](./docs/demos/ex28.png)
+
+### Bài 29 — Bảng kết quả học tập
+
+![Giao diện Bài 29](./docs/demos/ex29.png)
+
+### Bài 30 — Admin Dashboard
+
+![Giao diện Bài 30](./docs/demos/ex30.png)
