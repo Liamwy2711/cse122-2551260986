@@ -2,6 +2,7 @@
   --sidebar-width: 230px;
   --dashboard-progress-height: 6px;
   --dashboard-sidebar-bg: #212529;
+  --dashboard-active-bg: #0d6efd;
   --dashboard-surface: #fff;
 }
 
@@ -13,7 +14,12 @@ body {
   flex: 0 0 var(--sidebar-width);
   width: var(--sidebar-width);
   min-height: 100vh;
+  padding-inline: 1.25rem;
   background-color: var(--dashboard-sidebar-bg);
+}
+
+.sidebar h2 {
+  white-space: nowrap;
 }
 
 .sidebar .nav-link {
@@ -22,7 +28,8 @@ body {
 }
 
 .sidebar .nav-link.active {
-  background-color: var(--bs-primary);
+  background-color: var(--dashboard-active-bg);
+  color: #fff;
 }
 
 .progress {
