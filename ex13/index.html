@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Đồng hồ LED hiển thị thời gian thực và lời chào theo giờ hệ thống.">
+  <title>Đồng hồ LED thời gian thực</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="dong-ho-page">
+    <section class="dong-ho" id="dong-ho" aria-label="Đồng hồ thời gian thực">
+      <div class="chu-so" aria-hidden="true">
+        <img id="gio-chuc" src="images/00.gif" alt="" width="34" height="52">
+        <img id="gio-don-vi" src="images/00.gif" alt="" width="34" height="52">
+        <img class="hai-cham" src="images/haicham.gif" alt="" width="18" height="52">
+        <img id="phut-chuc" src="images/00.gif" alt="" width="34" height="52">
+        <img id="phut-don-vi" src="images/00.gif" alt="" width="34" height="52">
+        <img class="hai-cham" src="images/haicham.gif" alt="" width="18" height="52">
+        <img id="giay-chuc" src="images/00.gif" alt="" width="34" height="52">
+        <img id="giay-don-vi" src="images/00.gif" alt="" width="34" height="52">
+      </div>
+      <p class="gio-he-thong" id="gio-he-thong" aria-live="off"></p>
+    </section>
+    <p class="loi-chao" id="loi-chao" aria-live="polite"></p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
