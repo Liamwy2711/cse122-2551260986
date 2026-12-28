@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6; bài 27 giới thiệu danh lam thắng cảnh bằng Card, Dialog và Accordion; bài 28 trình chiếu ảnh điểm đến cùng các tab thông tin chuyến đi.
+Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới thiệu sáu kỳ quan thiên nhiên Việt Nam; bài 15 là máy tính bỏ túi; bài 16 quản lý danh sách việc cần làm; bài 17 kiểm tra biểu mẫu đăng ký; bài 18 trình bày bài viết về bông điên điển cùng danh sách ẩm thực miền Nam; bài 19 giới thiệu Mũi Né; bài 20 thử nghiệm hiệu ứng ảnh CSS3 và SVG; bài 21 dựng cổng thông tin bằng CSS Grid Areas; bài 22 chuyển giao diện sáng/tối bằng CSS Variables và JavaScript; bài 23 là thư viện ảnh có hiệu ứng hover zoom; bài 24 trình bày bảng giá ba gói khóa học; bài 25 là trang du lịch với Bootstrap 6 Navbar và Grid; bài 26 là form đăng ký CLB với Bootstrap 6; bài 27 giới thiệu danh lam thắng cảnh bằng Card, Dialog và Accordion; bài 28 trình chiếu ảnh điểm đến cùng các tab thông tin chuyến đi; bài 29 trình bày bảng kết quả học tập và phân trang.
 
 ## Cấu trúc thư mục
 
@@ -62,13 +62,16 @@ Repository gồm các bài thực hành HTML, CSS và JavaScript. Bài 14 giới
 │   ├── css/style.css
 │   └── js/script.js
 ├── ex27/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+├── ex28/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex29/
     ├── index.html
     ├── css/style.css
-    └── images/
-└── ex28/
-    ├── index.html
-    ├── css/style.css
-    └── images/
 ```
 
 ## Installation
@@ -84,7 +87,7 @@ Không cần cài thêm package. Các bài Bootstrap lấy thư viện từ jsDe
 
 ## Cách chạy
 
-Mở file `index.html` của bài muốn xem (từ `ex14` đến `ex28`) trong trình duyệt. Bài 25, 26, 27 và 28 tải Bootstrap 6 từ jsDelivr. Bài 25, 27 và 28 dùng ảnh cục bộ trong thư mục `images/` tương ứng.
+Mở file `index.html` của bài muốn xem (từ `ex14` đến `ex29`) trong trình duyệt. Bài 25, 26, 27, 28 và 29 tải Bootstrap 6 từ jsDelivr. Bài 25, 27 và 28 dùng ảnh cục bộ trong thư mục `images/` tương ứng.
 
 ## Công nghệ sử dụng
 
